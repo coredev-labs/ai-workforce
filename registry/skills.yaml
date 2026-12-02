@@ -258,6 +258,138 @@
       "owner": "coredev-labs",
       "certification": null,
       "source_ids": []
+    },
+    {
+      "id": "shape-app-sales-story",
+      "version": "0.1.0",
+      "path": "skills/documentation/shape-app-sales-story",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-modern-app-deck",
+      "version": "0.1.0",
+      "path": "skills/documentation/design-modern-app-deck",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "model-sales-workbook",
+      "version": "0.1.0",
+      "path": "skills/documentation/model-sales-workbook",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "build-local-app-presentation",
+      "version": "0.1.0",
+      "path": "skills/documentation/build-local-app-presentation",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "validate-sales-claims",
+      "version": "0.1.0",
+      "path": "skills/documentation/validate-sales-claims",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "plan-instagram-campaign",
+      "version": "0.1.0",
+      "path": "skills/documentation/plan-instagram-campaign",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "script-instagram-creative",
+      "version": "0.1.0",
+      "path": "skills/documentation/script-instagram-creative",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "measure-instagram-campaign",
+      "version": "0.1.0",
+      "path": "skills/documentation/measure-instagram-campaign",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "benchmark-market-competitors",
+      "version": "0.1.0",
+      "path": "skills/management/benchmark-market-competitors",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "estimate-addressable-market",
+      "version": "0.1.0",
+      "path": "skills/management/estimate-addressable-market",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "track-market-signals",
+      "version": "0.1.0",
+      "path": "skills/management/track-market-signals",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "triage-corporate-law-mx",
+      "version": "0.1.0",
+      "path": "skills/management/triage-corporate-law-mx",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "official-corporate-legal-mx"
+      ]
+    },
+    {
+      "id": "triage-corporate-law-br",
+      "version": "0.1.0",
+      "path": "skills/management/triage-corporate-law-br",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "official-corporate-legal-br"
+      ]
+    },
+    {
+      "id": "triage-corporate-law-us",
+      "version": "0.1.0",
+      "path": "skills/management/triage-corporate-law-us",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "official-corporate-legal-us"
+      ]
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "social-media-marketing-specialist",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "plan-instagram-campaign",
+      "version": "0.1.0"
+    },
+    {
+      "id": "script-instagram-creative",
+      "version": "0.1.0"
+    },
+    {
+      "id": "measure-instagram-campaign",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}

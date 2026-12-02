@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "corporate-legal-br",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "triage-corporate-law-br",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}

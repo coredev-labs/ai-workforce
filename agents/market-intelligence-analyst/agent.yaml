@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "market-intelligence-analyst",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "benchmark-market-competitors",
+      "version": "0.1.0"
+    },
+    {
+      "id": "estimate-addressable-market",
+      "version": "0.1.0"
+    },
+    {
+      "id": "track-market-signals",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}

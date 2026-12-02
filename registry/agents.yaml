@@ -208,6 +208,54 @@
       "status": "draft",
       "owner": "coredev-labs",
       "certification": null
+    },
+    {
+      "id": "commercial-presentations-specialist",
+      "version": "0.1.0",
+      "path": "agents/commercial-presentations-specialist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "social-media-marketing-specialist",
+      "version": "0.1.0",
+      "path": "agents/social-media-marketing-specialist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "market-intelligence-analyst",
+      "version": "0.1.0",
+      "path": "agents/market-intelligence-analyst",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "corporate-legal-mx",
+      "version": "0.1.0",
+      "path": "agents/corporate-legal-mx",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "corporate-legal-br",
+      "version": "0.1.0",
+      "path": "agents/corporate-legal-br",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "corporate-legal-us",
+      "version": "0.1.0",
+      "path": "agents/corporate-legal-us",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
     }
   ]
 }

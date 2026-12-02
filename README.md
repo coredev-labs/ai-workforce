@@ -12,4 +12,6 @@ Base versionada de agentes, competências e avaliações reutilizáveis por proj
 
 Os modelos estão em [templates](templates/README.md). Consulte a [estrutura](docs/architecture.md) e rode `python3 scripts/validate.py` para verificar a fundação localmente.
 
-Consulte a [revisão do time inicial](docs/team-review.md) para ver os 26 papéis e seus casos de avaliação.
+Consulte a [revisão do time inicial](docs/team-review.md) para ver os 32 papéis e seus casos de avaliação.
+
+Veja também o [organograma](docs/organization.md) e a [cobertura para homologação](docs/certification-coverage.md).

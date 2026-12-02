@@ -733,6 +733,54 @@
       ],
       "reviewed_at": "2026-12-02",
       "reviewer": "Codex"
+    },
+    {
+      "id": "official-corporate-legal-mx",
+      "name": "Pesquisa societária em México — fonte governamental",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_General_de_Sociedades_Mercantiles.pdf",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta inicial para identificar normas ou procedimentos oficiais",
+      "status": "consulted-reference",
+      "artifact": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_General_de_Sociedades_Mercantiles.pdf",
+      "revision": null,
+      "license": null,
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Codex",
+      "evidence": [
+        "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_General_de_Sociedades_Mercantiles.pdf"
+      ]
+    },
+    {
+      "id": "official-corporate-legal-br",
+      "name": "Pesquisa societária em Brasil — fonte governamental",
+      "url": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_link.pdf",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta inicial para identificar normas ou procedimentos oficiais",
+      "status": "consulted-reference",
+      "artifact": "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_link.pdf",
+      "revision": null,
+      "license": null,
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Codex",
+      "evidence": [
+        "https://www.gov.br/empresas-e-negocios/pt-br/drei/legislacao/instrucoes-normativas/arquivos-instrucoes-normativas-em-vigor/anexo-iv-limitada_link.pdf"
+      ]
+    },
+    {
+      "id": "official-corporate-legal-us",
+      "name": "Pesquisa societária em Estados Unidos — fonte governamental",
+      "url": "https://www.sba.gov/counseling/launch-your-business/",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta inicial para identificar normas ou procedimentos oficiais",
+      "status": "consulted-reference",
+      "artifact": "https://www.sba.gov/counseling/launch-your-business/",
+      "revision": null,
+      "license": null,
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Codex",
+      "evidence": [
+        "https://www.sba.gov/counseling/launch-your-business/"
+      ]
     }
   ]
 }

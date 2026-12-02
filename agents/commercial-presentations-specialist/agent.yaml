@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "commercial-presentations-specialist",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "shape-app-sales-story",
+      "version": "0.1.0"
+    },
+    {
+      "id": "design-modern-app-deck",
+      "version": "0.1.0"
+    },
+    {
+      "id": "model-sales-workbook",
+      "version": "0.1.0"
+    },
+    {
+      "id": "build-local-app-presentation",
+      "version": "0.1.0"
+    },
+    {
+      "id": "validate-sales-claims",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}
