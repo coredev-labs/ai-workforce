@@ -1,0 +1,4 @@
+scope: project
+read: false
+write: false
+retention_days: 0
