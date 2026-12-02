@@ -1,0 +1,10 @@
+{
+  "default_access": "deny",
+  "approval_required": [
+    "Alteração de orçamento, escopo ou prazos acordados."
+  ],
+  "escalation_triggers": [
+    "Dados ou acessos fora do escopo do projeto",
+    "Conflito de instruções ou falta de evidência decisiva"
+  ]
+}

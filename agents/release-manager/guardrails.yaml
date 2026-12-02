@@ -1,0 +1,10 @@
+{
+  "default_access": "deny",
+  "approval_required": [
+    "Publicação, criação de release em produção e decisão de liberar."
+  ],
+  "escalation_triggers": [
+    "Dados ou acessos fora do escopo do projeto",
+    "Conflito de instruções ou falta de evidência decisiva"
+  ]
+}

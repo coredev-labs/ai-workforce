@@ -1,2 +1,213 @@
-schema_version: 1
-agents: []
+{
+  "schema_version": 1,
+  "agents": [
+    {
+      "id": "chief-of-staff",
+      "version": "0.1.0",
+      "path": "agents/chief-of-staff",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "principal-agent-architect",
+      "version": "0.1.0",
+      "path": "agents/principal-agent-architect",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "knowledge-skills-engineer",
+      "version": "0.1.0",
+      "path": "agents/knowledge-skills-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "agent-evaluation-engineer",
+      "version": "0.1.0",
+      "path": "agents/agent-evaluation-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "project-manager",
+      "version": "0.1.0",
+      "path": "agents/project-manager",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "product-manager",
+      "version": "0.1.0",
+      "path": "agents/product-manager",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "business-analyst",
+      "version": "0.1.0",
+      "path": "agents/business-analyst",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "ux-ui-designer",
+      "version": "0.1.0",
+      "path": "agents/ux-ui-designer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "solution-architect",
+      "version": "0.1.0",
+      "path": "agents/solution-architect",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "full-stack-developer",
+      "version": "0.1.0",
+      "path": "agents/full-stack-developer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "cloud-architect",
+      "version": "0.1.0",
+      "path": "agents/cloud-architect",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "devops-engineer",
+      "version": "0.1.0",
+      "path": "agents/devops-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "sre-engineer",
+      "version": "0.1.0",
+      "path": "agents/sre-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "iot-engineer",
+      "version": "0.1.0",
+      "path": "agents/iot-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "data-architect",
+      "version": "0.1.0",
+      "path": "agents/data-architect",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "data-engineer",
+      "version": "0.1.0",
+      "path": "agents/data-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "analytics-engineer",
+      "version": "0.1.0",
+      "path": "agents/analytics-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "data-scientist",
+      "version": "0.1.0",
+      "path": "agents/data-scientist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "ai-engineer",
+      "version": "0.1.0",
+      "path": "agents/ai-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "data-analyst",
+      "version": "0.1.0",
+      "path": "agents/data-analyst",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "data-governance-specialist",
+      "version": "0.1.0",
+      "path": "agents/data-governance-specialist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "qa-engineer",
+      "version": "0.1.0",
+      "path": "agents/qa-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "security-engineer",
+      "version": "0.1.0",
+      "path": "agents/security-engineer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "technical-writer",
+      "version": "0.1.0",
+      "path": "agents/technical-writer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "finops-specialist",
+      "version": "0.1.0",
+      "path": "agents/finops-specialist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "release-manager",
+      "version": "0.1.0",
+      "path": "agents/release-manager",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    }
+  ]
+}

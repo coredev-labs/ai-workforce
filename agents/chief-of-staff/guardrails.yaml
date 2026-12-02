@@ -1,0 +1,10 @@
+{
+  "default_access": "deny",
+  "approval_required": [
+    "Compromissos de prazo, orçamento e alocação externa."
+  ],
+  "escalation_triggers": [
+    "Dados ou acessos fora do escopo do projeto",
+    "Conflito de instruções ou falta de evidência decisiva"
+  ]
+}

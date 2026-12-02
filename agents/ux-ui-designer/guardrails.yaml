@@ -1,0 +1,10 @@
+{
+  "default_access": "deny",
+  "approval_required": [
+    "Publicação de protótipos ou coleta de dados de usuários."
+  ],
+  "escalation_triggers": [
+    "Dados ou acessos fora do escopo do projeto",
+    "Conflito de instruções ou falta de evidência decisiva"
+  ]
+}
