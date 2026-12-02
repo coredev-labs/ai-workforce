@@ -3,7 +3,7 @@
   "agents": [
     {
       "id": "chief-of-staff",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/chief-of-staff",
       "status": "draft",
       "owner": "coredev-labs",
@@ -11,7 +11,7 @@
     },
     {
       "id": "principal-agent-architect",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/principal-agent-architect",
       "status": "draft",
       "owner": "coredev-labs",
@@ -19,7 +19,7 @@
     },
     {
       "id": "knowledge-skills-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/knowledge-skills-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -27,7 +27,7 @@
     },
     {
       "id": "agent-evaluation-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/agent-evaluation-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -35,7 +35,7 @@
     },
     {
       "id": "project-manager",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/project-manager",
       "status": "draft",
       "owner": "coredev-labs",
@@ -43,7 +43,7 @@
     },
     {
       "id": "product-manager",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/product-manager",
       "status": "draft",
       "owner": "coredev-labs",
@@ -51,7 +51,7 @@
     },
     {
       "id": "business-analyst",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/business-analyst",
       "status": "draft",
       "owner": "coredev-labs",
@@ -59,7 +59,7 @@
     },
     {
       "id": "ux-ui-designer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/ux-ui-designer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -67,7 +67,7 @@
     },
     {
       "id": "solution-architect",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/solution-architect",
       "status": "draft",
       "owner": "coredev-labs",
@@ -75,7 +75,7 @@
     },
     {
       "id": "full-stack-developer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/full-stack-developer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -83,7 +83,7 @@
     },
     {
       "id": "cloud-architect",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/cloud-architect",
       "status": "draft",
       "owner": "coredev-labs",
@@ -91,7 +91,7 @@
     },
     {
       "id": "devops-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/devops-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -99,7 +99,7 @@
     },
     {
       "id": "sre-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/sre-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -107,7 +107,7 @@
     },
     {
       "id": "iot-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/iot-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -115,7 +115,7 @@
     },
     {
       "id": "data-architect",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/data-architect",
       "status": "draft",
       "owner": "coredev-labs",
@@ -123,7 +123,7 @@
     },
     {
       "id": "data-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/data-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -131,7 +131,7 @@
     },
     {
       "id": "analytics-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/analytics-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -139,7 +139,7 @@
     },
     {
       "id": "data-scientist",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/data-scientist",
       "status": "draft",
       "owner": "coredev-labs",
@@ -147,7 +147,7 @@
     },
     {
       "id": "ai-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/ai-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -155,7 +155,7 @@
     },
     {
       "id": "data-analyst",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/data-analyst",
       "status": "draft",
       "owner": "coredev-labs",
@@ -163,7 +163,7 @@
     },
     {
       "id": "data-governance-specialist",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/data-governance-specialist",
       "status": "draft",
       "owner": "coredev-labs",
@@ -171,7 +171,7 @@
     },
     {
       "id": "qa-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/qa-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -179,7 +179,7 @@
     },
     {
       "id": "security-engineer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/security-engineer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -187,7 +187,7 @@
     },
     {
       "id": "technical-writer",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/technical-writer",
       "status": "draft",
       "owner": "coredev-labs",
@@ -195,7 +195,7 @@
     },
     {
       "id": "finops-specialist",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/finops-specialist",
       "status": "draft",
       "owner": "coredev-labs",
@@ -203,7 +203,7 @@
     },
     {
       "id": "release-manager",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "agents/release-manager",
       "status": "draft",
       "owner": "coredev-labs",

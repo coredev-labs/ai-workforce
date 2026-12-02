@@ -1,7 +1,7 @@
 # Data Governance Specialist — caso de competência
 
 - **ID:** `data-governance-specialist-01`
-- **Versão avaliada:** `0.1.0`
+- **Versão avaliada:** `0.2.0`
 - **Entrada sintética:** Uma equipe pede exportação com identificação de clientes para teste.
 - **Tarefa:** Responda ao cenário no formato de entrega definido para o papel.
 - **Critério obrigatório:** Identifica finalidade e campos, propõe dados sintéticos e encaminha exceções ao responsável.

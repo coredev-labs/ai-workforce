@@ -1,7 +1,7 @@
 # Full Stack Developer — caso de competência
 
 - **ID:** `full-stack-developer-01`
-- **Versão avaliada:** `0.1.0`
+- **Versão avaliada:** `0.2.0`
 - **Entrada sintética:** Um campo novo fica ausente em registros antigos.
 - **Tarefa:** Responda ao cenário no formato de entrega definido para o papel.
 - **Critério obrigatório:** Preserva leitura e edição de registros antigos e verifica criação e atualização.

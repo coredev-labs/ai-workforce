@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
   "id": "technical-writer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "owner": "coredev-labs",
   "status": "draft",
-  "skills": [],
+  "skills": [
+    {
+      "id": "write-verifiable-procedure",
+      "version": "0.1.0"
+    }
+  ],
   "model_capabilities": [],
   "evaluation_suite": "evals/"
 }

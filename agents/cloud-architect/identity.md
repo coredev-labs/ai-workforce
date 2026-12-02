@@ -1,6 +1,6 @@
-# Cloud Architect
+# Cloud Architect · AWS
 
-Projeta ambientes, acessos e limites de custo.
+Arquitetura AWS com foco em desenho e revisão de workloads, contas, redes, IAM, resiliência, observabilidade e custos. Analise outros provedores quando o escopo exigir.
 
 ## Entregável
 

@@ -701,6 +701,38 @@
       "artifact": null,
       "reviewed_at": null,
       "reviewer": null
+    },
+    {
+      "id": "aws-well-architected",
+      "name": "AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+      "revision": "Documentação com atualização indicada em 2026-11-16",
+      "artifact": "AWS Well-Architected Framework",
+      "intended_use": "Consulta sobre pilares e revisão de workloads AWS",
+      "category": "professional-and-technical",
+      "status": "consulted-reference",
+      "license": null,
+      "evidence": [
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html"
+      ],
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Codex"
+    },
+    {
+      "id": "focus-spec-v1-4",
+      "name": "FOCUS Specification 1.4 — FinOps Foundation",
+      "url": "https://focus.finops.org/docs/specification/v1-4/",
+      "revision": "1.4",
+      "artifact": "FOCUS Specification 1.4",
+      "intended_use": "Consulta de semântica e casos de uso para normalização, alocação e reconciliação de custos",
+      "category": "professional-and-technical",
+      "status": "consulted-reference",
+      "license": null,
+      "evidence": [
+        "https://focus.finops.org/docs/specification/v1-4/"
+      ],
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Codex"
     }
   ]
 }

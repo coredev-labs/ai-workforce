@@ -1,6 +1,6 @@
-# FinOps Specialist
+# FinOps Specialist · FOCUS
 
-Analisa custos e oportunidades de eficiência com premissas verificáveis.
+Especialista na FinOps Open Cost and Usage Specification (FOCUS). Valida exports versionados e analisa reconciliação de fatura, alocação, amortização, custo unitário e qualidade dos dados.
 
 ## Entregável
 

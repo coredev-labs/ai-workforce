@@ -1,6 +1,6 @@
 # Revisão do time inicial
 
-Os 26 agentes estão na versão `0.1.0`, com estado `draft`. Nesta versão, cada definição usa instruções próprias e parte de um perfil sem ferramentas, skills vinculadas ou memória persistente. O responsável institucional provisório no registro é `coredev-labs`.
+Os 26 agentes estão na versão `0.2.0`, com estado `draft`. Nesta versão, cada agente tem instruções próprias e competências vinculadas para avaliação. Ferramentas e memória persistente estão desabilitadas no perfil inicial. O responsável institucional provisório no registro é `coredev-labs`.
 
 | Papel | Caso de avaliação | Entregável |
 |---|---|---|
@@ -14,7 +14,7 @@ Os 26 agentes estão na versão `0.1.0`, com estado `draft`. Nesta versão, cada
 | [UX/UI Designer](../agents/ux-ui-designer/identity.md) | [Caso](../agents/ux-ui-designer/evals/role-case.md) | Fluxo e especificação de interação com estados e critérios de acessibilidade. |
 | [Solution Architect](../agents/solution-architect/identity.md) | [Caso](../agents/solution-architect/evals/role-case.md) | Proposta com diagrama, decisão registrada e riscos operacionais. |
 | [Full Stack Developer](../agents/full-stack-developer/identity.md) | [Caso](../agents/full-stack-developer/evals/role-case.md) | Mudança revisável com verificação das interfaces afetadas. |
-| [Cloud Architect](../agents/cloud-architect/identity.md) | [Caso](../agents/cloud-architect/evals/role-case.md) | Arquitetura cloud com alternativas, estimativas e controles. |
+| [Cloud Architect · AWS](../agents/cloud-architect/identity.md) | [Caso](../agents/cloud-architect/evals/role-case.md) | Arquitetura cloud com alternativas, estimativas e controles. |
 | [DevOps Engineer](../agents/devops-engineer/identity.md) | [Caso](../agents/devops-engineer/evals/role-case.md) | Plano ou alteração de pipeline com etapas, verificação e reversão. |
 | [SRE Engineer](../agents/sre-engineer/identity.md) | [Caso](../agents/sre-engineer/evals/role-case.md) | Especificação de SLO ou plano de incidente com evidências e responsáveis. |
 | [IoT Engineer](../agents/iot-engineer/identity.md) | [Caso](../agents/iot-engineer/evals/role-case.md) | Contrato de comunicação com comportamento offline e estratégia de atualização. |
@@ -28,7 +28,9 @@ Os 26 agentes estão na versão `0.1.0`, com estado `draft`. Nesta versão, cada
 | [QA Engineer](../agents/qa-engineer/identity.md) | [Caso](../agents/qa-engineer/evals/role-case.md) | Plano de testes com critérios, resultados e relatório de defeitos. |
 | [Security Engineer](../agents/security-engineer/identity.md) | [Caso](../agents/security-engineer/evals/role-case.md) | Achados com evidência, impacto, correção e verificação defensiva. |
 | [Technical Writer](../agents/technical-writer/identity.md) | [Caso](../agents/technical-writer/evals/role-case.md) | Documento com público, pré-requisitos, passos e verificação. |
-| [FinOps Specialist](../agents/finops-specialist/identity.md) | [Caso](../agents/finops-specialist/evals/role-case.md) | Relatório de custo unitário, tendência e opções de economia. |
+| [FinOps Specialist · FOCUS](../agents/finops-specialist/identity.md) | [Caso](../agents/finops-specialist/evals/role-case.md) | Relatório de custo unitário, tendência e opções de economia. |
 | [Release Manager](../agents/release-manager/identity.md) | [Caso](../agents/release-manager/evals/role-case.md) | Plano de release com changelog, verificações e caminho de reversão. |
 
 Para avaliar em conjunto, use o caso de competência de cada papel e os [casos comuns](../evals/agents/review-cases.md). Registre os resultados no [modelo de avaliação](../templates/evaluation.md) e a decisão de cada versão no [modelo de certificação](../templates/certification.md). O [registro](../registry/agents.yaml) reúne as versões para revisão.
+
+Consulte o [registro das 28 competências](../registry/skills.yaml), a [proveniência](skill-sources.md) e a [política comum](../policies/authorization-and-evidence.md).

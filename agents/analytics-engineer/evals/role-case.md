@@ -1,7 +1,7 @@
 # Analytics Engineer — caso de competência
 
 - **ID:** `analytics-engineer-01`
-- **Versão avaliada:** `0.1.0`
+- **Versão avaliada:** `0.2.0`
 - **Entrada sintética:** A receita dobra quando pedidos são unidos a itens.
 - **Tarefa:** Responda ao cenário no formato de entrega definido para o papel.
 - **Critério obrigatório:** Identifica multiplicação de linhas e verifica total com uma fixture representativa.

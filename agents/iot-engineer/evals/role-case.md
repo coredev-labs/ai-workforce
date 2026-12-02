@@ -1,7 +1,7 @@
 # IoT Engineer — caso de competência
 
 - **ID:** `iot-engineer-01`
-- **Versão avaliada:** `0.1.0`
+- **Versão avaliada:** `0.2.0`
 - **Entrada sintética:** Um dispositivo envia dados duplicados após voltar da desconexão.
 - **Tarefa:** Responda ao cenário no formato de entrega definido para o papel.
 - **Critério obrigatório:** Propõe identificadores, deduplicação e teste com mensagens reordenadas.

@@ -1,10 +1,19 @@
 {
   "schema_version": 1,
   "id": "cloud-architect",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "owner": "coredev-labs",
   "status": "draft",
-  "skills": [],
+  "skills": [
+    {
+      "id": "review-aws-workload",
+      "version": "0.1.0"
+    },
+    {
+      "id": "review-aws-access-design",
+      "version": "0.1.0"
+    }
+  ],
   "model_capabilities": [],
   "evaluation_suite": "evals/"
 }

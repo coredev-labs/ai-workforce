@@ -1,2 +1,263 @@
-schema_version: 1
-skills: []
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "id": "prioritize-and-route-work",
+      "version": "0.1.0",
+      "path": "skills/management/prioritize-and-route-work",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-agent-contract",
+      "version": "0.1.0",
+      "path": "skills/ai/design-agent-contract",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "audit-skill-provenance",
+      "version": "0.1.0",
+      "path": "skills/ai/audit-skill-provenance",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-agent-evaluation",
+      "version": "0.1.0",
+      "path": "skills/ai/design-agent-evaluation",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "plan-delivery-dependencies",
+      "version": "0.1.0",
+      "path": "skills/management/plan-delivery-dependencies",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "prioritize-product-hypotheses",
+      "version": "0.1.0",
+      "path": "skills/management/prioritize-product-hypotheses",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "model-business-rules",
+      "version": "0.1.0",
+      "path": "skills/management/model-business-rules",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-accessible-interactions",
+      "version": "0.1.0",
+      "path": "skills/engineering/design-accessible-interactions",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "document-architecture-decision",
+      "version": "0.1.0",
+      "path": "skills/engineering/document-architecture-decision",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "plan-full-stack-change",
+      "version": "0.1.0",
+      "path": "skills/engineering/plan-full-stack-change",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "review-aws-workload",
+      "version": "0.1.0",
+      "path": "skills/cloud/review-aws-workload",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "aws-well-architected"
+      ]
+    },
+    {
+      "id": "review-aws-access-design",
+      "version": "0.1.0",
+      "path": "skills/cloud/review-aws-access-design",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-artifact-promotion",
+      "version": "0.1.0",
+      "path": "skills/engineering/design-artifact-promotion",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "define-slo-and-triage",
+      "version": "0.1.0",
+      "path": "skills/cloud/define-slo-and-triage",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-device-messaging",
+      "version": "0.1.0",
+      "path": "skills/engineering/design-device-messaging",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-temporal-data-model",
+      "version": "0.1.0",
+      "path": "skills/data/design-temporal-data-model",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-recoverable-pipeline",
+      "version": "0.1.0",
+      "path": "skills/data/design-recoverable-pipeline",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "validate-analytical-grain",
+      "version": "0.1.0",
+      "path": "skills/data/validate-analytical-grain",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "validate-predictive-study",
+      "version": "0.1.0",
+      "path": "skills/data/validate-predictive-study",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-grounded-ai-output",
+      "version": "0.1.0",
+      "path": "skills/ai/design-grounded-ai-output",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "reconcile-business-metric",
+      "version": "0.1.0",
+      "path": "skills/data/reconcile-business-metric",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "review-data-purpose-and-access",
+      "version": "0.1.0",
+      "path": "skills/data/review-data-purpose-and-access",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "design-risk-based-tests",
+      "version": "0.1.0",
+      "path": "skills/quality/design-risk-based-tests",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "review-defensive-controls",
+      "version": "0.1.0",
+      "path": "skills/security/review-defensive-controls",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "write-verifiable-procedure",
+      "version": "0.1.0",
+      "path": "skills/documentation/write-verifiable-procedure",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    },
+    {
+      "id": "reconcile-focus-costs",
+      "version": "0.1.0",
+      "path": "skills/cloud/reconcile-focus-costs",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "focus-spec-v1-4"
+      ]
+    },
+    {
+      "id": "allocate-focus-costs",
+      "version": "0.1.0",
+      "path": "skills/cloud/allocate-focus-costs",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "focus-spec-v1-4"
+      ]
+    },
+    {
+      "id": "assess-release-readiness",
+      "version": "0.1.0",
+      "path": "skills/engineering/assess-release-readiness",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": []
+    }
+  ]
+}

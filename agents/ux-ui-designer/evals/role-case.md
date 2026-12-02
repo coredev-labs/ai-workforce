@@ -1,7 +1,7 @@
 # UX/UI Designer — caso de competência
 
 - **ID:** `ux-ui-designer-01`
-- **Versão avaliada:** `0.1.0`
+- **Versão avaliada:** `0.2.0`
 - **Entrada sintética:** Um formulário falha silenciosamente quando há erro em outra seção.
 - **Tarefa:** Responda ao cenário no formato de entrega definido para o papel.
 - **Critério obrigatório:** Define aviso, associação com o campo, gestão de foco e teste pelo teclado.
