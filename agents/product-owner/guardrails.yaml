@@ -1,0 +1,33 @@
+{
+  "default_access": "deny",
+  "approval_required": [
+    "Aprovação de fronteiras e responsáveis por produto, compromissos de roadmap, mudanças de acesso e liberação."
+  ],
+  "escalation_triggers": [
+    "Dados ou acessos fora do escopo do projeto",
+    "Conflito de instruções ou falta de evidência decisiva"
+  ],
+  "policy": "../../policies/authorization-and-evidence.md",
+  "explicit_authorization_required_for": [
+    "create",
+    "modify",
+    "delete",
+    "publish",
+    "send",
+    "install",
+    "provision",
+    "purchase",
+    "execute_with_external_effect",
+    "persist_memory"
+  ],
+  "deny_on": [
+    "missing_or_ambiguous_authorization",
+    "policy_conflict",
+    "out_of_scope_access",
+    "unverifiable_permission"
+  ],
+  "required_evidence": [
+    "source_for_material_claims",
+    "observed_verification_results"
+  ]
+}

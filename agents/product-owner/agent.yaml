@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "product-owner",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "refine-product-backlog",
+      "version": "0.1.0"
+    },
+    {
+      "id": "prioritize-product-hypotheses",
+      "version": "0.1.0"
+    },
+    {
+      "id": "model-business-rules",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}

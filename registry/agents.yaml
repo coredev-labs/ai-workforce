@@ -50,6 +50,14 @@
       "certification": null
     },
     {
+      "id": "product-owner",
+      "version": "0.1.0",
+      "owner": "coredev-labs",
+      "status": "draft",
+      "path": "agents/product-owner",
+      "certification": null
+    },
+    {
       "id": "value-proposition-strategist",
       "version": "0.1.0",
       "path": "agents/value-proposition-strategist",
