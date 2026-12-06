@@ -1,6 +1,6 @@
 # Organograma da CoreDev Labs
 
-A direção humana define prioridades, orçamento e aprovações. O [Chief of Staff](../agents/chief-of-staff/identity.md) coordena as demandas e os encaminhamentos. O jurídico de pesquisa encaminha conclusões profissionais a advogado habilitado na jurisdição. O desenho organiza 32 papéis e representa coordenação funcional.
+A direção humana define prioridades, orçamento e aprovações. O [Chief of Staff](../agents/chief-of-staff/identity.md) coordena as demandas e os encaminhamentos. O jurídico de pesquisa encaminha conclusões profissionais a advogado habilitado na jurisdição. O desenho organiza 33 papéis e representa coordenação funcional.
 
 ```mermaid
 flowchart TD
@@ -11,7 +11,7 @@ flowchart TD
     Staff --> G1
     G2["Produto, design e entrega · 4"]
     Staff --> G2
-    G3["Engenharia, cloud e qualidade · 10"]
+    G3["Engenharia, cloud e qualidade · 11"]
     Staff --> G3
     G4["Dados e IA · 7"]
     Staff --> G4
@@ -36,6 +36,7 @@ flowchart TD
     G3 --> G3R8["Security Engineer"]
     G3 --> G3R9["Technical Writer"]
     G3 --> G3R10["Release Manager"]
+    G3 --> G3R11["Backend Engineer"]
     G4 --> G4R1["Data Architect"]
     G4 --> G4R2["Data Engineer"]
     G4 --> G4R3["Analytics Engineer"]
@@ -69,6 +70,7 @@ flowchart TD
 
 - [Solution Architect](../agents/solution-architect/identity.md)
 - [Full Stack Developer](../agents/full-stack-developer/identity.md)
+- [Backend Engineer](../agents/backend-engineer/identity.md)
 - [Cloud Architect · AWS](../agents/cloud-architect/identity.md)
 - [DevOps Engineer](../agents/devops-engineer/identity.md)
 - [SRE Engineer](../agents/sre-engineer/identity.md)

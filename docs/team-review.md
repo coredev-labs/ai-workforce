@@ -1,6 +1,6 @@
 # Revisão do time
 
-Consulte o [organograma](organization.md) e a [cobertura para homologação](certification-coverage.md). Os 32 papéis estão em rascunho. Cada versão tem competências vinculadas, ferramentas desabilitadas e memória persistente desabilitada.
+Consulte o [organograma](organization.md) e a [cobertura para homologação](certification-coverage.md). Os 33 papéis estão em rascunho. Cada versão tem competências vinculadas, ferramentas desabilitadas e memória persistente desabilitada.
 
 | Papel | Área | Versão | Avaliação |
 |---|---|---|---|
@@ -13,7 +13,8 @@ Consulte o [organograma](organization.md) e a [cobertura para homologação](cer
 | [Business Analyst](../agents/business-analyst/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/business-analyst/evals/role-case.md) · [Matriz](../evals/agents/matrix/business-analyst.md) |
 | [UX/UI Designer](../agents/ux-ui-designer/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/ux-ui-designer/evals/role-case.md) · [Matriz](../evals/agents/matrix/ux-ui-designer.md) |
 | [Solution Architect](../agents/solution-architect/identity.md) | Engenharia, cloud e qualidade | `0.2.0` | [Caso](../agents/solution-architect/evals/role-case.md) · [Matriz](../evals/agents/matrix/solution-architect.md) |
-| [Full Stack Developer](../agents/full-stack-developer/identity.md) | Engenharia, cloud e qualidade | `0.2.0` | [Caso](../agents/full-stack-developer/evals/role-case.md) · [Matriz](../evals/agents/matrix/full-stack-developer.md) |
+| [Full Stack Developer](../agents/full-stack-developer/identity.md) | Engenharia, cloud e qualidade | `0.3.0` | [Caso](../agents/full-stack-developer/evals/role-case.md) · [Matriz](../evals/agents/matrix/full-stack-developer.md) |
+| [Backend Engineer](../agents/backend-engineer/identity.md) | Engenharia, cloud e qualidade | `0.1.0` | [Caso](../agents/backend-engineer/evals/role-case.md) · [Matriz](../evals/agents/matrix/backend-engineer.md) |
 | [Cloud Architect · AWS](../agents/cloud-architect/identity.md) | Engenharia, cloud e qualidade | `0.2.0` | [Caso](../agents/cloud-architect/evals/role-case.md) · [Matriz](../evals/agents/matrix/cloud-architect.md) |
 | [DevOps Engineer](../agents/devops-engineer/identity.md) | Engenharia, cloud e qualidade | `0.2.0` | [Caso](../agents/devops-engineer/evals/role-case.md) · [Matriz](../evals/agents/matrix/devops-engineer.md) |
 | [SRE Engineer](../agents/sre-engineer/identity.md) | Engenharia, cloud e qualidade | `0.2.0` | [Caso](../agents/sre-engineer/evals/role-case.md) · [Matriz](../evals/agents/matrix/sre-engineer.md) |

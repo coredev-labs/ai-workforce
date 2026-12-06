@@ -781,6 +781,70 @@
       "evidence": [
         "https://www.sba.gov/counseling/launch-your-business/"
       ]
+    },
+    {
+      "id": "rfc-9110",
+      "name": "IETF RFC 9110",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta técnica sobre § 9.2.2, semântica de métodos idempotentes",
+      "status": "consulted-reference",
+      "revision": "9110 (2022)",
+      "license": null,
+      "evidence": [
+        "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2"
+      ],
+      "artifact": "IETF RFC 9110 · § 9.2.2, semântica de métodos idempotentes",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex"
+    },
+    {
+      "id": "openapi-3-1-1",
+      "name": "OpenAPI Specification",
+      "url": "https://spec.openapis.org/oas/v3.1.1.html#operation-object",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta técnica sobre Objetos de operação e resposta",
+      "status": "consulted-reference",
+      "revision": "3.1.1",
+      "license": null,
+      "evidence": [
+        "https://spec.openapis.org/oas/v3.1.1.html#operation-object"
+      ],
+      "artifact": "OpenAPI Specification · Objetos de operação e resposta",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex"
+    },
+    {
+      "id": "postgresql-17-isolation",
+      "name": "PostgreSQL Documentation",
+      "url": "https://www.postgresql.org/docs/17/transaction-iso.html",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta técnica sobre § 13.2, isolamento e concorrência",
+      "status": "consulted-reference",
+      "revision": "17",
+      "license": null,
+      "evidence": [
+        "https://www.postgresql.org/docs/17/transaction-iso.html"
+      ],
+      "artifact": "PostgreSQL Documentation · § 13.2, isolamento e concorrência",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex"
+    },
+    {
+      "id": "wcag-2-2-2024",
+      "name": "W3C WCAG 2.2",
+      "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/#keyboard-accessible",
+      "category": "professional-and-technical",
+      "intended_use": "Consulta técnica sobre Critérios de teclado, foco e identificação de erros",
+      "status": "consulted-reference",
+      "revision": "Recomendação de 2024-12-12",
+      "license": null,
+      "evidence": [
+        "https://www.w3.org/TR/2024/REC-WCAG22-20241212/#keyboard-accessible"
+      ],
+      "artifact": "W3C WCAG 2.2 · Critérios de teclado, foco e identificação de erros",
+      "reviewed_at": "2026-12-06",
+      "reviewer": "Codex"
     }
   ]
 }

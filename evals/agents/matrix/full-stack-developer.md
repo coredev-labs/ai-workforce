@@ -1,6 +1,6 @@
 # Full Stack Developer
 
-**Versão.** `0.2.0`
+**Versão.** `0.3.0`
 
 **Contexto sintético do papel.** Um campo novo fica ausente em registros antigos.
 

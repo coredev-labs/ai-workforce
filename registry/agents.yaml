@@ -75,8 +75,16 @@
     },
     {
       "id": "full-stack-developer",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "agents/full-stack-developer",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
+      "id": "backend-engineer",
+      "version": "0.1.0",
+      "path": "agents/backend-engineer",
       "status": "draft",
       "owner": "coredev-labs",
       "certification": null
