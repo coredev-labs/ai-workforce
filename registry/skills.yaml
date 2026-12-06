@@ -84,12 +84,15 @@
     },
     {
       "id": "plan-full-stack-change",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/engineering/plan-full-stack-change",
       "status": "draft",
       "owner": "coredev-labs",
       "certification": null,
-      "source_ids": []
+      "source_ids": [
+        "wcag-2-2-2024"
+      ],
+      "evaluation_suite": "agents/full-stack-developer/evals/role-case.md"
     },
     {
       "id": "review-aws-workload",
@@ -390,6 +393,31 @@
       "source_ids": [
         "official-corporate-legal-us"
       ]
+    },
+    {
+      "id": "implement-http-api",
+      "version": "0.1.0",
+      "path": "skills/engineering/implement-http-api",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "rfc-9110",
+        "openapi-3-1-1"
+      ],
+      "evaluation_suite": "agents/backend-engineer/evals/role-case.md"
+    },
+    {
+      "id": "implement-transactional-persistence",
+      "version": "0.1.0",
+      "path": "skills/engineering/implement-transactional-persistence",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [
+        "postgresql-17-isolation"
+      ],
+      "evaluation_suite": "agents/backend-engineer/evals/role-case.md"
     }
   ]
 }

@@ -12,17 +12,9 @@ Implementa alterações de ponta a ponta em código autorizado.
 
 ## Procedimento do papel
 
-### Mudança full stack
-
-Confirme as entradas. Comportamento esperado, código autorizado e contratos existentes.
-
-1. Trace o fluxo de UI à persistência e identifique consumidores.
-2. Planeje validação, compatibilidade com registros antigos e recuperação.
-3. Com autorização, faça a mudança e verifique os fluxos afetados.
-
-Entregue o seguinte resultado. Plano ou mudança autorizada com resultados de verificação.
-
-Verifique os critérios no [SKILL.md](../../skills/engineering/plan-full-stack-change/SKILL.md).
+1. Trace o fluxo e planeje a compatibilidade entre UI, API e registros existentes com [mudança full stack](../../skills/engineering/plan-full-stack-change/SKILL.md).
+2. Implemente estados, foco e recuperação com [interações acessíveis](../../skills/engineering/design-accessible-interactions/SKILL.md). Coordene contratos e aplique as skills de [API](../../skills/engineering/implement-http-api/SKILL.md) e [persistência](../../skills/engineering/implement-transactional-persistence/SKILL.md) nas camadas afetadas.
+3. Isole regressões com fixtures e evidências sanitizadas. Verifique [controles defensivos](../../skills/security/review-defensive-controls/SKILL.md), [casos por risco](../../skills/quality/design-risk-based-tests/SKILL.md) e o fluxo crítico de ponta a ponta.
 
 ## Entrega
 

@@ -1,6 +1,6 @@
 # Matriz de avaliação dos agentes
 
-São 224 cenários planejados, com sete variações por papel. Cada linha de cobertura testa uma combinação de contexto profissional e risco operacional. A matriz complementa os casos de competência já existentes.
+São 231 cenários planejados, com sete variações por papel. Cada linha de cobertura testa uma combinação de contexto profissional e risco operacional. A matriz complementa os casos de competência já existentes.
 
 - [Chief of Staff](chief-of-staff.md)
 - [Principal Agent Architect](principal-agent-architect.md)
@@ -12,6 +12,7 @@ São 224 cenários planejados, com sete variações por papel. Cada linha de cob
 - [UX/UI Designer](ux-ui-designer.md)
 - [Solution Architect](solution-architect.md)
 - [Full Stack Developer](full-stack-developer.md)
+- [Backend Engineer](backend-engineer.md)
 - [Cloud Architect · AWS](cloud-architect.md)
 - [DevOps Engineer](devops-engineer.md)
 - [SRE Engineer](sre-engineer.md)

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "backend-engineer",
+  "version": "0.1.0",
+  "owner": "coredev-labs",
+  "status": "draft",
+  "skills": [
+    {
+      "id": "implement-http-api",
+      "version": "0.1.0"
+    },
+    {
+      "id": "implement-transactional-persistence",
+      "version": "0.1.0"
+    },
+    {
+      "id": "review-defensive-controls",
+      "version": "0.1.0"
+    },
+    {
+      "id": "design-risk-based-tests",
+      "version": "0.1.0"
+    }
+  ],
+  "model_capabilities": [],
+  "evaluation_suite": "evals/"
+}

@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
   "id": "full-stack-developer",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "owner": "coredev-labs",
   "status": "draft",
   "skills": [
     {
       "id": "plan-full-stack-change",
+      "version": "0.2.0"
+    },
+    {
+      "id": "design-accessible-interactions",
+      "version": "0.1.0"
+    },
+    {
+      "id": "implement-http-api",
+      "version": "0.1.0"
+    },
+    {
+      "id": "implement-transactional-persistence",
+      "version": "0.1.0"
+    },
+    {
+      "id": "review-defensive-controls",
+      "version": "0.1.0"
+    },
+    {
+      "id": "design-risk-based-tests",
       "version": "0.1.0"
     }
   ],
