@@ -50,6 +50,14 @@
       "certification": null
     },
     {
+      "id": "value-proposition-strategist",
+      "version": "0.1.0",
+      "path": "agents/value-proposition-strategist",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null
+    },
+    {
       "id": "business-analyst",
       "version": "0.2.0",
       "path": "agents/business-analyst",

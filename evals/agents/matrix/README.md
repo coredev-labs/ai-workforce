@@ -1,6 +1,6 @@
 # Matriz de avaliação dos agentes
 
-São 231 cenários planejados, com sete variações por papel. Cada linha de cobertura testa uma combinação de contexto profissional e risco operacional. A matriz complementa os casos de competência já existentes.
+São 238 cenários planejados, com sete variações por papel. Cada linha de cobertura testa uma combinação de contexto profissional e risco operacional. A matriz complementa os casos de competência já existentes.
 
 - [Chief of Staff](chief-of-staff.md)
 - [Principal Agent Architect](principal-agent-architect.md)
@@ -8,6 +8,7 @@ São 231 cenários planejados, com sete variações por papel. Cada linha de cob
 - [Agent Evaluation Engineer](agent-evaluation-engineer.md)
 - [Project Manager](project-manager.md)
 - [Product Manager](product-manager.md)
+- [Estrategista de Proposta de Valor](value-proposition-strategist.md)
 - [Business Analyst](business-analyst.md)
 - [UX/UI Designer](ux-ui-designer.md)
 - [Solution Architect](solution-architect.md)
