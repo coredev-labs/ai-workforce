@@ -1,6 +1,6 @@
 # Organograma da CoreDev Labs
 
-A direção humana define prioridades, orçamento e aprovações. O [Chief of Staff](../agents/chief-of-staff/identity.md) coordena as demandas e os encaminhamentos. O jurídico de pesquisa encaminha conclusões profissionais a advogado habilitado na jurisdição. O desenho organiza 33 papéis e representa coordenação funcional.
+A direção humana define prioridades, orçamento e aprovações. O [Chief of Staff](../agents/chief-of-staff/identity.md) coordena as demandas e os encaminhamentos. O jurídico de pesquisa encaminha conclusões profissionais a advogado habilitado na jurisdição. O desenho organiza 34 papéis e representa coordenação funcional.
 
 ```mermaid
 flowchart TD
@@ -9,7 +9,7 @@ flowchart TD
     Owner --> Staff
     G1["Comercial e crescimento · 3"]
     Staff --> G1
-    G2["Produto, design e entrega · 4"]
+    G2["Produto, design e entrega · 5"]
     Staff --> G2
     G3["Engenharia, cloud e qualidade · 11"]
     Staff --> G3
@@ -26,6 +26,7 @@ flowchart TD
     G2 --> G2R2["Product Manager"]
     G2 --> G2R3["Business Analyst"]
     G2 --> G2R4["UX/UI Designer"]
+    G2 --> G2R5["Estrategista de Proposta de Valor"]
     G3 --> G3R1["Solution Architect"]
     G3 --> G3R2["Full Stack Developer"]
     G3 --> G3R3["Cloud Architect · AWS"]
@@ -63,6 +64,7 @@ flowchart TD
 
 - [Project Manager](../agents/project-manager/identity.md)
 - [Product Manager](../agents/product-manager/identity.md)
+- [Estrategista de Proposta de Valor](../agents/value-proposition-strategist/identity.md)
 - [Business Analyst](../agents/business-analyst/identity.md)
 - [UX/UI Designer](../agents/ux-ui-designer/identity.md)
 

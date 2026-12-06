@@ -418,6 +418,16 @@
         "postgresql-17-isolation"
       ],
       "evaluation_suite": "agents/backend-engineer/evals/role-case.md"
+    },
+    {
+      "id": "build-value-proposition",
+      "version": "0.1.0",
+      "path": "skills/management/build-value-proposition",
+      "status": "draft",
+      "owner": "coredev-labs",
+      "certification": null,
+      "source_ids": [],
+      "evaluation_suite": "agents/value-proposition-strategist/evals/role-case.md"
     }
   ]
 }
