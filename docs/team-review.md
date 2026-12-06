@@ -1,6 +1,6 @@
 # Revisão do time
 
-Consulte o [organograma](organization.md) e a [cobertura para homologação](certification-coverage.md). Os 34 papéis estão em rascunho. Cada versão tem competências vinculadas, ferramentas desabilitadas e memória persistente desabilitada.
+Consulte o [organograma](organization.md) e a [cobertura para homologação](certification-coverage.md). Os 35 papéis estão em rascunho. Cada versão tem competências vinculadas, ferramentas desabilitadas e memória persistente desabilitada.
 
 | Papel | Área | Versão | Avaliação |
 |---|---|---|---|
@@ -10,6 +10,7 @@ Consulte o [organograma](organization.md) e a [cobertura para homologação](cer
 | [Agent Evaluation Engineer](../agents/agent-evaluation-engineer/identity.md) | Agent Factory | `0.2.0` | [Caso](../agents/agent-evaluation-engineer/evals/role-case.md) · [Matriz](../evals/agents/matrix/agent-evaluation-engineer.md) |
 | [Project Manager](../agents/project-manager/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/project-manager/evals/role-case.md) · [Matriz](../evals/agents/matrix/project-manager.md) |
 | [Product Manager](../agents/product-manager/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/product-manager/evals/role-case.md) · [Matriz](../evals/agents/matrix/product-manager.md) |
+| [Product Owner](../agents/product-owner/identity.md) | Produto, design e entrega | `0.1.0` | [Caso](../agents/product-owner/evals/role-case.md) · [Matriz](../evals/agents/matrix/product-owner.md) |
 | [Estrategista de Proposta de Valor](../agents/value-proposition-strategist/identity.md) | Produto, design e entrega | `0.1.0` | [Caso](../agents/value-proposition-strategist/evals/role-case.md) · [Matriz](../evals/agents/matrix/value-proposition-strategist.md) |
 | [Business Analyst](../agents/business-analyst/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/business-analyst/evals/role-case.md) · [Matriz](../evals/agents/matrix/business-analyst.md) |
 | [UX/UI Designer](../agents/ux-ui-designer/identity.md) | Produto, design e entrega | `0.2.0` | [Caso](../agents/ux-ui-designer/evals/role-case.md) · [Matriz](../evals/agents/matrix/ux-ui-designer.md) |

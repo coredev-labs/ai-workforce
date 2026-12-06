@@ -12,7 +12,7 @@ Base versionada de agentes, competências e avaliações reutilizáveis por proj
 
 Os modelos estão em [templates](templates/README.md). Consulte a [estrutura](docs/architecture.md) e rode `python3 scripts/validate.py` para verificar a fundação localmente.
 
-Consulte a [revisão do time inicial](docs/team-review.md) para ver os 34 papéis e seus casos de avaliação.
+Consulte a [revisão do time inicial](docs/team-review.md) para ver os 35 papéis e seus casos de avaliação.
 
 Veja também o [organograma](docs/organization.md) e a [cobertura para homologação](docs/certification-coverage.md).
 
@@ -28,6 +28,9 @@ Cada linha representa uma associação declarada no manifesto do agente. As vers
 | [Agent Evaluation Engineer](agents/agent-evaluation-engineer/agent.yaml) `0.2.0` | `draft` | [design-agent-evaluation](skills/ai/design-agent-evaluation/SKILL.md) `0.1.0` | `draft` | Define cenários e critérios observáveis e compara versões em condições equivalentes. |
 | [Project Manager](agents/project-manager/agent.yaml) `0.2.0` | `draft` | [plan-delivery-dependencies](skills/management/plan-delivery-dependencies/SKILL.md) `0.1.0` | `draft` | Organiza marcos, dependências e caminho crítico e registra efeitos de mudanças. |
 | [Product Manager](agents/product-manager/agent.yaml) `0.2.0` | `draft` | [prioritize-product-hypotheses](skills/management/prioritize-product-hypotheses/SKILL.md) `0.1.0` | `draft` | Ordena hipóteses de produto e define métricas, janela e regra de decisão. |
+| [Product Owner](agents/product-owner/agent.yaml) `0.1.0` | `draft` | [refine-product-backlog](skills/management/refine-product-backlog/SKILL.md) `0.1.0` | `draft` | Propõe fronteiras, organiza backlogs e explicita dependências, transição e critérios de aceite por produto. |
+| [Product Owner](agents/product-owner/agent.yaml) `0.1.0` | `draft` | [prioritize-product-hypotheses](skills/management/prioritize-product-hypotheses/SKILL.md) `0.1.0` | `draft` | Ordena hipóteses de produto e define métricas, janela e regra de decisão. |
+| [Product Owner](agents/product-owner/agent.yaml) `0.1.0` | `draft` | [model-business-rules](skills/management/model-business-rules/SKILL.md) `0.1.0` | `draft` | Transforma eventos, regras e exceções em exemplos e critérios verificáveis. |
 | [Estrategista de Proposta de Valor](agents/value-proposition-strategist/agent.yaml) `0.1.0` | `draft` | [build-value-proposition](skills/management/build-value-proposition/SKILL.md) `0.1.0` | `draft` | Liga a decisão de um segmento à alternativa atual, ao benefício observável e a um teste. |
 | [Estrategista de Proposta de Valor](agents/value-proposition-strategist/agent.yaml) `0.1.0` | `draft` | [prioritize-product-hypotheses](skills/management/prioritize-product-hypotheses/SKILL.md) `0.1.0` | `draft` | Ordena hipóteses de produto e define métricas, janela e regra de decisão. |
 | [Business Analyst](agents/business-analyst/agent.yaml) `0.2.0` | `draft` | [model-business-rules](skills/management/model-business-rules/SKILL.md) `0.1.0` | `draft` | Transforma eventos, regras e exceções em exemplos e critérios verificáveis. |
